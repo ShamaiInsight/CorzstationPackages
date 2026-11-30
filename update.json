@@ -1,7 +1,7 @@
 {
   "schema": 2,
-  "version": "2026.11.17-dashboard.35",
+  "version": "2026.11.30-dashboard.37",
   "package_url": "package.zip",
-  "sha256": "fa2ef18a7bd0c02c42a3bc1de00c3d313fa71c236ecb9bd03bb079adfa12122b",
-  "size": 13370796
+  "sha256": "257a9fad31fd3449fb7821a378750774785e5c49238c565b85eb2b73f0e5f61f",
+  "size": 13395388
 }
